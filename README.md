@@ -7,7 +7,7 @@ Aspiring Data Scientist · ML Engineer · Data Analyst · SDE
 
 ## About Me
 
-* Currently pursuing a Magor in Data Science
+* Currently pursuing a Major in Data Science
 * Interested in machine learning, analytics, and software development
 * Enjoy building end-to-end applications powered by data
 * Exploring deep learning and scalable systems
@@ -28,10 +28,6 @@ Aspiring Data Scientist · ML Engineer · Data Analyst · SDE
   Regression modeling with cross-validation and visualization
   *R · ggplot2 · caret*
 
-* **Email Spam Classifier**
-  NLP-based classification using machine learning models
-  *Python · Scikit-learn*
-
 * **Project Tracking System**
   CLI-based task and project manager
   *C++ · OOP*
@@ -41,10 +37,10 @@ Aspiring Data Scientist · ML Engineer · Data Analyst · SDE
 ## Skills
 
 **Languages**
-Python · R · C++ · SQL · Bash
+C . Python · R · C++ · SQL · Bash
 
 **Data Science & ML**
-Machine Learning · NLP · Time Series · Statistics
+Machine Learning · Time Series · Statistics · NLP 
 
 **Software & Tools**
 Pandas · NumPy · Scikit-learn · Statsmodels · Streamlit · Plotly · Git
